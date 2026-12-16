@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/banner.svg" width="100%" alt="fjrryjq" /></p>
+<p align="center"><img src="./assets/banner.svg" width="850" alt="fjrryjq" /></p>
 
 <br />
 
@@ -7,7 +7,7 @@
 
 <br />
 
-<p align="center"><img src="./assets/telemetry.svg" width="100%" alt="LLM Inference Telemetry" /></p>
+<p align="center"><img src="./assets/telemetry.svg" width="850" alt="LLM Inference Telemetry" /></p>
 
 <details>
 <summary><code>&gt; whoami --verbose</code></summary>
