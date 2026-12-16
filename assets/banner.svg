@@ -1,158 +1,255 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="@fjrryjq — Large Language Models, Inference, Agents">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="@fjrryjq — Large Language Models, Inference, Agents">
   <defs>
-    <!-- Deep obsidian surface with subtle depth -->
-    <linearGradient id="surface" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="65%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#11161f"/>
+    <!-- Deep obsidian canvas -->
+    <linearGradient id="bgCanvas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d14"/>
+      <stop offset="50%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0b101b"/>
     </linearGradient>
 
-    <!-- Quiet ice-blue ambient wash on the right -->
-    <radialGradient id="ambient" cx="78%" cy="48%" r="46%">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.08"/>
-      <stop offset="55%" stop-color="#79c0ff" stop-opacity="0.025"/>
+    <!-- Atmospheric indigo & cyan radial glows -->
+    <radialGradient id="glowCyan" cx="74%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="45%" stop-color="#58a6ff" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Fine dot-matrix grid -->
-    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="10" cy="10" r="0.8" fill="#30363d" opacity="0.65"/>
+    <radialGradient id="glowIndigo" cx="62%" cy="65%" r="48%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#79c0ff" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#58a6ff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle dot matrix -->
+    <pattern id="dotMatrix" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.85" fill="#30363d" opacity="0.7"/>
     </pattern>
 
-    <!-- Soft mask so dots fade gracefully around text & edges -->
-    <radialGradient id="gridFade" cx="72%" cy="50%" r="58%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+    <radialGradient id="dotMaskGrad" cx="72%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
       <stop offset="60%" stop-color="#ffffff" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08"/>
     </radialGradient>
     <mask id="dotMask">
-      <rect width="900" height="240" fill="url(#gridFade)"/>
+      <rect width="1200" height="400" fill="url(#dotMaskGrad)"/>
     </mask>
 
-    <!-- Attention-flow gradients -->
-    <linearGradient id="streamMuted" x1="0%" y1="0%" x2="100%" y2="0%">
+    <!-- Perspective floor fade -->
+    <linearGradient id="floorFade" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#30363d" stop-opacity="0"/>
-      <stop offset="35%" stop-color="#484f58" stop-opacity="0.45"/>
-      <stop offset="75%" stop-color="#58a6ff" stop-opacity="0.22"/>
+      <stop offset="40%" stop-color="#58a6ff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <!-- Sweeping attention-arc gradients -->
+    <linearGradient id="arcCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#79c0ff" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="#79c0ff" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="streamIce" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#58a6ff" stop-opacity="0.32"/>
-      <stop offset="70%" stop-color="#79c0ff" stop-opacity="0.48"/>
-      <stop offset="100%" stop-color="#79c0ff" stop-opacity="0"/>
+    <linearGradient id="arcIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#818cf8" stop-opacity="0.3"/>
+      <stop offset="75%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#79c0ff" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    <linearGradient id="pulseCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e0f2fe" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </linearGradient>
+
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="60%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+
+    <filter id="nodeGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
   <style>
-    .title {
+    .hero-handle {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-      font-size: 28px;
-      font-weight: 600;
-      letter-spacing: 1.5px;
+      font-size: 52px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
       fill: #f0f6fc;
     }
-    .subtitle {
+    .hero-subtitle {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      font-size: 14px;
+      font-size: 18px;
       font-weight: 400;
-      letter-spacing: 0.5px;
-      fill: #8b949e;
+      letter-spacing: 0.6px;
+      fill: #94a3b8;
     }
-    .meta {
+    .hero-meta {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      letter-spacing: 2px;
+      fill: #64748b;
+    }
+    .coord {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-size: 10px;
-      letter-spacing: 1.4px;
-      fill: #484f58;
+      letter-spacing: 1.5px;
+      fill: #475569;
     }
 
-    @keyframes driftA {
-      0% { stroke-dashoffset: 360; }
-      100% { stroke-dashoffset: -360; }
+    @keyframes pulseFlowA {
+      0% { stroke-dashoffset: 620; }
+      100% { stroke-dashoffset: -620; }
     }
-    @keyframes driftB {
-      0% { stroke-dashoffset: 420; }
-      100% { stroke-dashoffset: -420; }
+    @keyframes pulseFlowB {
+      0% { stroke-dashoffset: 740; }
+      100% { stroke-dashoffset: -740; }
     }
-    @keyframes breathe {
-      0%, 100% { opacity: 0.3; }
+    @keyframes orbitSpinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes orbitSpinRev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.45; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.22); }
+    }
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.25; }
       50% { opacity: 0.85; }
     }
 
-    .flow-a {
-      stroke-dasharray: 48 312;
-      animation: driftA 11s linear infinite;
-    }
-    .flow-b {
-      stroke-dasharray: 36 384;
-      animation: driftB 14s linear 2.5s infinite;
-    }
-    .flow-c {
-      stroke-dasharray: 42 318;
-      animation: driftA 16s linear 5s infinite;
-    }
-    .node-1 { animation: breathe 5.5s ease-in-out infinite; }
-    .node-2 { animation: breathe 6.5s ease-in-out 1.8s infinite; }
-    .node-3 { animation: breathe 7.2s ease-in-out 3.4s infinite; }
+    .flow-1 { stroke-dasharray: 72 548; animation: pulseFlowA 8.5s linear infinite; }
+    .flow-2 { stroke-dasharray: 56 684; animation: pulseFlowB 11.5s linear 1.8s infinite; }
+    .flow-3 { stroke-dasharray: 64 556; animation: pulseFlowA 13s linear 4.2s infinite; }
+    .flow-4 { stroke-dasharray: 48 692; animation: pulseFlowB 10s linear 6s infinite; }
+
+    .ring-cw { transform-origin: 890px 195px; animation: orbitSpinSlow 70s linear infinite; }
+    .ring-ccw { transform-origin: 890px 195px; animation: orbitSpinRev 52s linear infinite; }
+
+    .n-pulse-a { transform-box: fill-box; transform-origin: center; animation: nodePulse 4.5s ease-in-out infinite; }
+    .n-pulse-b { transform-box: fill-box; transform-origin: center; animation: nodePulse 5.8s ease-in-out 1.5s infinite; }
+    .n-pulse-c { transform-box: fill-box; transform-origin: center; animation: nodePulse 6.4s ease-in-out 2.8s infinite; }
+
+    .star-a { animation: starTwinkle 4.2s ease-in-out infinite; }
+    .star-b { animation: starTwinkle 5.6s ease-in-out 1.7s infinite; }
+    .star-c { animation: starTwinkle 6.5s ease-in-out 3.1s infinite; }
   </style>
 
   <!-- Base container -->
-  <rect x="0.75" y="0.75" width="898.5" height="238.5" rx="12" fill="url(#surface)" stroke="#30363d" stroke-width="1"/>
-  <rect x="1" y="1" width="898" height="238" rx="12" fill="url(#ambient)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="14" fill="url(#bgCanvas)" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="1" y="1" width="1198" height="398" rx="14" fill="url(#glowIndigo)"/>
+  <rect x="1" y="1" width="1198" height="398" rx="14" fill="url(#glowCyan)"/>
 
-  <!-- Fine-grid dot matrix -->
-  <rect x="1" y="1" width="898" height="238" rx="12" fill="url(#dotGrid)" mask="url(#dotMask)"/>
+  <!-- Fine dot matrix -->
+  <rect x="1" y="1" width="1198" height="398" rx="14" fill="url(#dotMatrix)" mask="url(#dotMask)"/>
 
-  <!-- Subtle architectural corner marks -->
-  <g stroke="#30363d" stroke-width="1" opacity="0.8">
-    <path d="M 24 20 L 32 20 M 28 16 L 28 24"/>
-    <path d="M 868 220 L 876 220 M 872 216 L 872 224"/>
+  <!-- Subtle perspective horizon grid at bottom -->
+  <g stroke="url(#floorFade)" stroke-width="0.8" opacity="0.55">
+    <line x1="0" y1="322" x2="1200" y2="322"/>
+    <line x1="0" y1="344" x2="1200" y2="344"/>
+    <line x1="0" y1="370" x2="1200" y2="370"/>
+    <line x1="890" y1="260" x2="180" y2="399"/>
+    <line x1="890" y1="260" x2="420" y2="399"/>
+    <line x1="890" y1="260" x2="640" y2="399"/>
+    <line x1="890" y1="260" x2="890" y2="399"/>
+    <line x1="890" y1="260" x2="1120" y2="399"/>
   </g>
 
-  <!-- Understated attention-flow / token-stream curves -->
-  <g fill="none">
-    <!-- Base structural curves -->
-    <path d="M 380 185 C 490 185, 535 72, 650 86 C 745 97, 795 62, 876 54" stroke="url(#streamMuted)" stroke-width="1"/>
-    <path d="M 410 154 C 520 154, 560 118, 665 118 C 755 118, 805 104, 876 96" stroke="url(#streamIce)" stroke-width="1.15"/>
-    <path d="M 430 124 C 535 124, 575 148, 675 142 C 760 137, 810 152, 876 144" stroke="url(#streamIce)" stroke-width="1"/>
-    <path d="M 395 78 C 505 78, 555 178, 670 172 C 760 167, 805 186, 876 184" stroke="url(#streamMuted)" stroke-width="0.95"/>
-    <path d="M 465 204 C 565 198, 605 56, 705 62 C 780 67, 825 128, 876 122" stroke="url(#streamMuted)" stroke-width="0.85" opacity="0.7"/>
-
-    <!-- Slow-moving token pulses along primary curves -->
-    <path d="M 410 154 C 520 154, 560 118, 665 118 C 755 118, 805 104, 876 96" stroke="url(#pulseGrad)" stroke-width="1.5" stroke-linecap="round" class="flow-a"/>
-    <path d="M 430 124 C 535 124, 575 148, 675 142 C 760 137, 810 152, 876 144" stroke="url(#pulseGrad)" stroke-width="1.3" stroke-linecap="round" class="flow-b"/>
-    <path d="M 380 185 C 490 185, 535 72, 650 86 C 745 97, 795 62, 876 54" stroke="url(#pulseGrad)" stroke-width="1.2" stroke-linecap="round" class="flow-c"/>
+  <!-- Architectural corner registration marks -->
+  <g stroke="#30363d" stroke-width="1">
+    <path d="M 28 24 L 40 24 M 34 18 L 34 30"/>
+    <path d="M 1160 376 L 1172 376 M 1166 370 L 1166 382"/>
   </g>
+  <text x="52" y="29" class="coord">00 · LATENT SPACE</text>
+  <text x="1032" y="29" class="coord">RES 1200×400</text>
 
-  <!-- Quiet precision nodes at curve intersections -->
+  <!-- Right-side grand orbital attention rings & constellation -->
   <g>
-    <circle cx="665" cy="118" r="2.2" fill="#79c0ff" class="node-1"/>
-    <circle cx="665" cy="118" r="6" fill="none" stroke="#58a6ff" stroke-width="0.7" opacity="0.25" class="node-1"/>
+    <!-- Soft core halo -->
+    <circle cx="890" cy="195" r="145" fill="url(#glowCore)"/>
 
-    <circle cx="748" cy="142" r="1.9" fill="#58a6ff" class="node-2"/>
-    <circle cx="650" cy="86" r="1.8" fill="#79c0ff" class="node-3"/>
-    <circle cx="576" cy="136" r="1.5" fill="#484f58"/>
+    <!-- Outer dashed orbital ring (slow CW) -->
+    <g class="ring-cw">
+      <circle cx="890" cy="195" r="158" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="3 9" opacity="0.65"/>
+      <circle cx="890" cy="37" r="2.2" fill="#38bdf8" opacity="0.75"/>
+      <circle cx="1048" cy="195" r="2" fill="#818cf8" opacity="0.75"/>
+    </g>
+
+    <!-- Middle precision ring (slow CCW) -->
+    <g class="ring-ccw">
+      <circle cx="890" cy="195" r="114" fill="none" stroke="#475569" stroke-width="0.9" stroke-dasharray="16 8 3 8" opacity="0.55"/>
+      <circle cx="890" cy="81" r="2.5" fill="#79c0ff" opacity="0.85"/>
+    </g>
+
+    <!-- Tilted elliptical attention planes -->
+    <ellipse cx="890" cy="195" rx="205" ry="72" transform="rotate(-16 890 195)" fill="none" stroke="#38bdf8" stroke-width="0.9" opacity="0.22"/>
+    <ellipse cx="890" cy="195" rx="185" ry="64" transform="rotate(22 890 195)" fill="none" stroke="#818cf8" stroke-width="0.9" opacity="0.2"/>
+
+    <!-- Inner core ring -->
+    <circle cx="890" cy="195" r="56" fill="#0b101b" fill-opacity="0.75" stroke="#58a6ff" stroke-width="1.2" stroke-opacity="0.45"/>
+    <circle cx="890" cy="195" r="28" fill="none" stroke="#79c0ff" stroke-width="0.8" stroke-opacity="0.35"/>
+    <circle cx="890" cy="195" r="5" fill="#79c0ff" filter="url(#nodeGlow)" class="n-pulse-a"/>
   </g>
 
-  <!-- Left Typography Block -->
-  <g transform="translate(56, 0)">
-    <!-- Minimal accent hairline -->
-    <rect x="0" y="76" width="28" height="2" rx="1" fill="#58a6ff" opacity="0.75"/>
+  <!-- Sweeping multi-head attention / token-stream Bézier arcs -->
+  <g fill="none">
+    <path d="M 460 320 C 610 315, 670 110, 890 195 C 1015 242, 1085 110, 1185 88" stroke="url(#arcIndigo)" stroke-width="1.2"/>
+    <path d="M 490 250 C 640 245, 705 160, 890 195 C 1030 222, 1095 170, 1185 152" stroke="url(#arcCyan)" stroke-width="1.4"/>
+    <path d="M 520 182 C 660 182, 725 238, 890 195 C 1010 166, 1095 238, 1185 224" stroke="url(#arcCyan)" stroke-width="1.25"/>
+    <path d="M 475 115 C 625 115, 700 280, 890 195 C 1020 135, 1100 292, 1185 286" stroke="url(#arcIndigo)" stroke-width="1.1"/>
+    <path d="M 560 355 C 690 345, 755 68, 890 195 C 995 290, 1085 62, 1185 52" stroke="url(#arcIndigo)" stroke-width="0.95" opacity="0.75"/>
 
-    <!-- Main Handle Title -->
-    <text x="0" y="114" class="title"><tspan fill="#79c0ff" opacity="0.85">@</tspan>fjrryjq</text>
+    <!-- Animated glowing token pulses -->
+    <path d="M 490 250 C 640 245, 705 160, 890 195 C 1030 222, 1095 170, 1185 152" stroke="url(#pulseCyan)" stroke-width="2" stroke-linecap="round" class="flow-1"/>
+    <path d="M 520 182 C 660 182, 725 238, 890 195 C 1010 166, 1095 238, 1185 224" stroke="url(#pulseCyan)" stroke-width="1.8" stroke-linecap="round" class="flow-2"/>
+    <path d="M 460 320 C 610 315, 670 110, 890 195 C 1015 242, 1085 110, 1185 88" stroke="url(#pulseCyan)" stroke-width="1.6" stroke-linecap="round" class="flow-3"/>
+    <path d="M 475 115 C 625 115, 700 280, 890 195 C 1020 135, 1100 292, 1185 286" stroke="url(#pulseCyan)" stroke-width="1.5" stroke-linecap="round" class="flow-4"/>
+  </g>
 
-    <!-- Subtitle -->
-    <text x="0" y="144" class="subtitle">Large Language Models · Inference · Agents</text>
+  <!-- Constellation nodes & ambient stars -->
+  <g>
+    <circle cx="712" cy="176" r="3.2" fill="#38bdf8" filter="url(#nodeGlow)" class="n-pulse-b"/>
+    <circle cx="776" cy="242" r="2.8" fill="#818cf8" filter="url(#nodeGlow)" class="n-pulse-c"/>
+    <circle cx="1012" cy="148" r="3.2" fill="#79c0ff" filter="url(#nodeGlow)" class="n-pulse-a"/>
+    <circle cx="1038" cy="242" r="2.8" fill="#38bdf8" filter="url(#nodeGlow)" class="n-pulse-b"/>
+    <circle cx="818" cy="112" r="2.4" fill="#818cf8" class="n-pulse-c"/>
+    <circle cx="965" cy="285" r="2.4" fill="#79c0ff" class="n-pulse-a"/>
 
-    <!-- Quiet coordinate / domain tag -->
-    <text x="0" y="182" class="meta">SYSTEMS · EVALUATION · TOOL USE</text>
+    <!-- Ambient drifting particles -->
+    <circle cx="635" cy="84" r="1.4" fill="#79c0ff" class="star-a"/>
+    <circle cx="1115" cy="68" r="1.6" fill="#38bdf8" class="star-b"/>
+    <circle cx="1142" cy="312" r="1.4" fill="#818cf8" class="star-c"/>
+    <circle cx="678" cy="336" r="1.5" fill="#64748b" class="star-a"/>
+    <circle cx="842" cy="54" r="1.3" fill="#79c0ff" class="star-b"/>
+    <circle cx="1088" cy="195" r="1.5" fill="#94a3b8" class="star-c"/>
+  </g>
+
+  <!-- Left Hero Typography Block -->
+  <g transform="translate(76, 0)">
+    <rect x="0" y="118" width="44" height="3" rx="1.5" fill="url(#accentBar)"/>
+
+    <text x="0" y="182" class="hero-handle"><tspan fill="#38bdf8">@</tspan>fjrryjq</text>
+
+    <text x="2" y="224" class="hero-subtitle">Large Language Models · Inference · Agents</text>
+
+    <text x="2" y="274" class="hero-meta">SYSTEMS · EVALUATION · TOOL USE</text>
   </g>
 </svg>

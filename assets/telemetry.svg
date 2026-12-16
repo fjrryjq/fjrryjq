@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185" role="img" aria-label="LLM Inference Telemetry">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+
+    <linearGradient id="waveCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="75%" stop-color="#79c0ff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#79c0ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="waveIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#818cf8" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#79c0ff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .hdr {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      fill: #8b949e;
+      letter-spacing: 0.4px;
+    }
+    .live-txt {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10.5px;
+      fill: #34d399;
+      letter-spacing: 1.2px;
+    }
+    .k {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      fill: #64748b;
+    }
+    .v {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      fill: #e2e8f0;
+    }
+    .v-accent {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      fill: #79c0ff;
+    }
+    .v-green {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      fill: #34d399;
+    }
+    .wave-label {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10px;
+      fill: #475569;
+      letter-spacing: 1.3px;
+    }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes livePulse {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 1; }
+    }
+    @keyframes waveSlide {
+      0% { stroke-dashoffset: 240; }
+      100% { stroke-dashoffset: -240; }
+    }
+    @keyframes barBeat {
+      0%, 100% { transform: scaleY(0.35); opacity: 0.45; }
+      50% { transform: scaleY(1); opacity: 0.95; }
+    }
+
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    .live-dot { animation: livePulse 2.4s ease-in-out infinite; }
+    .stream-dash { stroke-dasharray: 44 196; animation: waveSlide 6s linear infinite; }
+
+    .b1 { transform-box: fill-box; transform-origin: bottom; animation: barBeat 1.9s ease-in-out 0.0s infinite; }
+    .b2 { transform-box: fill-box; transform-origin: bottom; animation: barBeat 2.3s ease-in-out 0.2s infinite; }
+    .b3 { transform-box: fill-box; transform-origin: bottom; animation: barBeat 1.7s ease-in-out 0.5s infinite; }
+    .b4 { transform-box: fill-box; transform-origin: bottom; animation: barBeat 2.5s ease-in-out 0.1s infinite; }
+    .b5 { transform-box: fill-box; transform-origin: bottom; animation: barBeat 2.0s ease-in-out 0.7s infinite; }
+    .b6 { transform-box: fill-box; transform-origin: bottom; animation: barBeat 1.8s ease-in-out 0.4s infinite; }
+    .b7 { transform-box: fill-box; transform-origin: bottom; animation: barBeat 2.4s ease-in-out 0.9s infinite; }
+    .b8 { transform-box: fill-box; transform-origin: bottom; animation: barBeat 2.1s ease-in-out 0.3s infinite; }
+    .b9 { transform-box: fill-box; transform-origin: bottom; animation: barBeat 1.6s ease-in-out 0.6s infinite; }
+    .b10 { transform-box: fill-box; transform-origin: bottom; animation: barBeat 2.2s ease-in-out 0.8s infinite; }
+    .b11 { transform-box: fill-box; transform-origin: bottom; animation: barBeat 1.9s ease-in-out 0.2s infinite; }
+    .b12 { transform-box: fill-box; transform-origin: bottom; animation: barBeat 2.6s ease-in-out 0.5s infinite; }
+  </style>
+
+  <!-- Container -->
+  <rect x="0.75" y="0.75" width="1198.5" height="183.5" rx="12" fill="url(#termBg)" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Title Bar -->
+  <path d="M 1 13 A 12 12 0 0 1 13 1 L 1187 1 A 12 12 0 0 1 1199 13 L 1199 36 L 1 36 Z" fill="#161b22"/>
+  <line x1="1" y1="36" x2="1199" y2="36" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Window dots -->
+  <circle cx="22" cy="18.5" r="4.5" fill="#30363d"/>
+  <circle cx="38" cy="18.5" r="4.5" fill="#30363d"/>
+  <circle cx="54" cy="18.5" r="4.5" fill="#30363d"/>
+
+  <text x="74" y="22.5" class="hdr">fjrryjq@inference ~ telemetry</text>
+
+  <!-- Live indicator -->
+  <circle cx="1136" cy="18.5" r="3.5" fill="#34d399" class="live-dot"/>
+  <text x="1146" y="22" class="live-txt">LIVE</text>
+
+  <!-- Vertical divider -->
+  <line x1="570" y1="54" x2="570" y2="164" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Left: Telemetry Readout -->
+  <g transform="translate(36, 70)">
+    <text x="0" y="0" class="k">model</text>
+    <text x="108" y="0" class="v-accent">reasoning</text>
+
+    <text x="0" y="28" class="k">context</text>
+    <text x="108" y="28" class="v">128k</text>
+
+    <text x="0" y="56" class="k">pipeline</text>
+    <text x="108" y="56" class="v">agentic-loop · tool-use</text>
+
+    <text x="0" y="84" class="k">status</text>
+    <text x="108" y="84" class="v-green">building</text>
+    <rect x="176" y="73" width="7" height="13" rx="1" fill="#79c0ff" class="cursor"/>
+  </g>
+
+  <!-- Right: Attention Waveform & Token Stream -->
+  <g transform="translate(610, 52)">
+    <text x="0" y="10" class="wave-label">ATTENTION HEADS · TOKEN STREAM</text>
+
+    <!-- Baseline -->
+    <line x1="0" y1="68" x2="545" y2="68" stroke="#21262d" stroke-width="1"/>
+
+    <!-- Waveforms -->
+    <path d="M 0 68 C 45 32, 90 104, 135 68 C 180 32, 225 104, 270 68 C 315 32, 360 104, 405 68 C 450 32, 495 104, 545 68" fill="none" stroke="url(#waveIndigo)" stroke-width="1.3"/>
+    <path d="M 0 68 C 55 98, 105 38, 160 68 C 215 98, 265 38, 320 68 C 375 98, 425 38, 480 68 C 510 84, 530 56, 545 68" fill="none" stroke="url(#waveCyan)" stroke-width="1.6"/>
+    <path d="M 0 68 C 55 98, 105 38, 160 68 C 215 98, 265 38, 320 68 C 375 98, 425 38, 480 68 C 510 84, 530 56, 545 68" fill="none" stroke="#e0f2fe" stroke-width="1.8" stroke-linecap="round" class="stream-dash" opacity="0.8"/>
+
+    <!-- Equalizer / token probability bars -->
+    <g transform="translate(360, 82)">
+      <rect x="0" y="0" width="6" height="28" rx="2" fill="url(#barGrad)" class="b1"/>
+      <rect x="14" y="0" width="6" height="28" rx="2" fill="url(#barGrad)" class="b2"/>
+      <rect x="28" y="0" width="6" height="28" rx="2" fill="url(#barGrad)" class="b3"/>
+      <rect x="42" y="0" width="6" height="28" rx="2" fill="url(#barGrad)" class="b4"/>
+      <rect x="56" y="0" width="6" height="28" rx="2" fill="url(#barGrad)" class="b5"/>
+      <rect x="70" y="0" width="6" height="28" rx="2" fill="url(#barGrad)" class="b6"/>
+      <rect x="84" y="0" width="6" height="28" rx="2" fill="url(#barGrad)" class="b7"/>
+      <rect x="98" y="0" width="6" height="28" rx="2" fill="url(#barGrad)" class="b8"/>
+      <rect x="112" y="0" width="6" height="28" rx="2" fill="url(#barGrad)" class="b9"/>
+      <rect x="126" y="0" width="6" height="28" rx="2" fill="url(#barGrad)" class="b10"/>
+      <rect x="140" y="0" width="6" height="28" rx="2" fill="url(#barGrad)" class="b11"/>
+      <rect x="154" y="0" width="6" height="28" rx="2" fill="url(#barGrad)" class="b12"/>
+    </g>
+  </g>
+</svg>
