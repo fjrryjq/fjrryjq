@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="Jinrui Feng (@fjrryjq) — Large Language Models, Inference, Agents">
+  <defs>
+    <!-- Deep obsidian surface with subtle depth -->
+    <linearGradient id="surface" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="65%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#11161f"/>
+    </linearGradient>
+
+    <!-- Quiet ice-blue ambient wash on the right -->
+    <radialGradient id="ambient" cx="78%" cy="48%" r="46%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.08"/>
+      <stop offset="55%" stop-color="#79c0ff" stop-opacity="0.025"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Fine dot-matrix grid -->
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="0.8" fill="#30363d" opacity="0.65"/>
+    </pattern>
+
+    <!-- Soft mask so dots fade gracefully around text & edges -->
+    <radialGradient id="gridFade" cx="72%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.12"/>
+    </radialGradient>
+    <mask id="dotMask">
+      <rect width="900" height="240" fill="url(#gridFade)"/>
+    </mask>
+
+    <!-- Attention-flow gradients -->
+    <linearGradient id="streamMuted" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#30363d" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#484f58" stop-opacity="0.45"/>
+      <stop offset="75%" stop-color="#58a6ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#79c0ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="streamIce" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#58a6ff" stop-opacity="0.32"/>
+      <stop offset="70%" stop-color="#79c0ff" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#79c0ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#79c0ff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .name {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 27px;
+      font-weight: 600;
+      letter-spacing: 3.2px;
+      fill: #f0f6fc;
+    }
+    .handle {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0.6px;
+      fill: #79c0ff;
+      opacity: 0.85;
+    }
+    .slash {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0px;
+      fill: #484f58;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      letter-spacing: 0.5px;
+      fill: #8b949e;
+    }
+    .meta {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10px;
+      letter-spacing: 1.4px;
+      fill: #484f58;
+    }
+
+    @keyframes driftA {
+      0% { stroke-dashoffset: 360; }
+      100% { stroke-dashoffset: -360; }
+    }
+    @keyframes driftB {
+      0% { stroke-dashoffset: 420; }
+      100% { stroke-dashoffset: -420; }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.85; }
+    }
+
+    .flow-a {
+      stroke-dasharray: 48 312;
+      animation: driftA 11s linear infinite;
+    }
+    .flow-b {
+      stroke-dasharray: 36 384;
+      animation: driftB 14s linear 2.5s infinite;
+    }
+    .flow-c {
+      stroke-dasharray: 42 318;
+      animation: driftA 16s linear 5s infinite;
+    }
+    .node-1 { animation: breathe 5.5s ease-in-out infinite; }
+    .node-2 { animation: breathe 6.5s ease-in-out 1.8s infinite; }
+    .node-3 { animation: breathe 7.2s ease-in-out 3.4s infinite; }
+  </style>
+
+  <!-- Base container -->
+  <rect x="0.75" y="0.75" width="898.5" height="238.5" rx="12" fill="url(#surface)" stroke="#30363d" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="238" rx="12" fill="url(#ambient)"/>
+
+  <!-- Fine-grid dot matrix -->
+  <rect x="1" y="1" width="898" height="238" rx="12" fill="url(#dotGrid)" mask="url(#dotMask)"/>
+
+  <!-- Subtle architectural corner marks -->
+  <g stroke="#30363d" stroke-width="1" opacity="0.8">
+    <path d="M 24 20 L 32 20 M 28 16 L 28 24"/>
+    <path d="M 868 220 L 876 220 M 872 216 L 872 224"/>
+  </g>
+
+  <!-- Understated attention-flow / token-stream curves -->
+  <g fill="none">
+    <!-- Base structural curves -->
+    <path d="M 380 185 C 490 185, 535 72, 650 86 C 745 97, 795 62, 876 54" stroke="url(#streamMuted)" stroke-width="1"/>
+    <path d="M 410 154 C 520 154, 560 118, 665 118 C 755 118, 805 104, 876 96" stroke="url(#streamIce)" stroke-width="1.15"/>
+    <path d="M 430 124 C 535 124, 575 148, 675 142 C 760 137, 810 152, 876 144" stroke="url(#streamIce)" stroke-width="1"/>
+    <path d="M 395 78 C 505 78, 555 178, 670 172 C 760 167, 805 186, 876 184" stroke="url(#streamMuted)" stroke-width="0.95"/>
+    <path d="M 465 204 C 565 198, 605 56, 705 62 C 780 67, 825 128, 876 122" stroke="url(#streamMuted)" stroke-width="0.85" opacity="0.7"/>
+
+    <!-- Slow-moving token pulses along primary curves -->
+    <path d="M 410 154 C 520 154, 560 118, 665 118 C 755 118, 805 104, 876 96" stroke="url(#pulseGrad)" stroke-width="1.5" stroke-linecap="round" class="flow-a"/>
+    <path d="M 430 124 C 535 124, 575 148, 675 142 C 760 137, 810 152, 876 144" stroke="url(#pulseGrad)" stroke-width="1.3" stroke-linecap="round" class="flow-b"/>
+    <path d="M 380 185 C 490 185, 535 72, 650 86 C 745 97, 795 62, 876 54" stroke="url(#pulseGrad)" stroke-width="1.2" stroke-linecap="round" class="flow-c"/>
+  </g>
+
+  <!-- Quiet precision nodes at curve intersections -->
+  <g>
+    <circle cx="665" cy="118" r="2.2" fill="#79c0ff" class="node-1"/>
+    <circle cx="665" cy="118" r="6" fill="none" stroke="#58a6ff" stroke-width="0.7" opacity="0.25" class="node-1"/>
+
+    <circle cx="748" cy="142" r="1.9" fill="#58a6ff" class="node-2"/>
+    <circle cx="650" cy="86" r="1.8" fill="#79c0ff" class="node-3"/>
+    <circle cx="576" cy="136" r="1.5" fill="#484f58"/>
+  </g>
+
+  <!-- Left Typography Block -->
+  <g transform="translate(56, 0)">
+    <!-- Minimal accent hairline -->
+    <rect x="0" y="76" width="28" height="2" rx="1" fill="#58a6ff" opacity="0.75"/>
+
+    <!-- Name + Handle -->
+    <text x="0" y="114" class="name">JINRUI FENG<tspan class="slash" dx="10">/</tspan><tspan class="handle" dx="10">@fjrryjq</tspan></text>
+
+    <!-- Subtitle -->
+    <text x="0" y="144" class="subtitle">Large Language Models · Inference · Agents</text>
+
+    <!-- Quiet coordinate / domain tag -->
+    <text x="0" y="182" class="meta">SYSTEMS · EVALUATION · TOOL USE</text>
+  </g>
+</svg>
