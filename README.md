@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/banner.svg" width="100%" alt="Jinrui Feng" /></p>
+<p align="center"><img src="./assets/banner.svg" width="100%" alt="fjrryjq" /></p>
 
 <br />
 

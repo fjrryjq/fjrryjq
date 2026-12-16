@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="Jinrui Feng (@fjrryjq) — Large Language Models, Inference, Agents">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="@fjrryjq — Large Language Models, Inference, Agents">
   <defs>
     <!-- Deep obsidian surface with subtle depth -->
     <linearGradient id="surface" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -52,27 +52,12 @@
   </defs>
 
   <style>
-    .name {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      font-size: 27px;
-      font-weight: 600;
-      letter-spacing: 3.2px;
-      fill: #f0f6fc;
-    }
-    .handle {
+    .title {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-      font-size: 13px;
-      font-weight: 400;
-      letter-spacing: 0.6px;
-      fill: #79c0ff;
-      opacity: 0.85;
-    }
-    .slash {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 13px;
-      font-weight: 400;
-      letter-spacing: 0px;
-      fill: #484f58;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      fill: #f0f6fc;
     }
     .subtitle {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
@@ -161,8 +146,8 @@
     <!-- Minimal accent hairline -->
     <rect x="0" y="76" width="28" height="2" rx="1" fill="#58a6ff" opacity="0.75"/>
 
-    <!-- Name + Handle -->
-    <text x="0" y="114" class="name">JINRUI FENG<tspan class="slash" dx="10">/</tspan><tspan class="handle" dx="10">@fjrryjq</tspan></text>
+    <!-- Main Handle Title -->
+    <text x="0" y="114" class="title"><tspan fill="#79c0ff" opacity="0.85">@</tspan>fjrryjq</text>
 
     <!-- Subtitle -->
     <text x="0" y="144" class="subtitle">Large Language Models · Inference · Agents</text>
