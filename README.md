@@ -1,31 +1,24 @@
 <div align="center">
-
-# Hi there, I'm Jinrui Feng 👋
-
-**Focusing on Large Language Models, AI Agents & Open Source**
-
+  <img src="./assets/hero-banner.svg" width="850" alt="Jinrui Feng (@fjrryjq) — Large Language Models, AI Agents, RAG & Open Source" />
 </div>
 
----
+## 01 · Focus & LLM Engineering
 
-### 🔭 About Me
-- 🤖 Deeply interested in **LLM Engineering**, **RAG**, and **Multi-Agent Systems**
-- 🛠️ Currently exploring open-source AI tooling, inference optimization, and evaluation
-- 🌱 Open to collaborating on practical LLM applications and developer tools
+- **LLM Engineering** — Prompt/context engineering, structured outputs, and tool-use orchestration
+- **RAG & Context Management** — Retrieval pipelines, hybrid indexing, and grounding evaluation
+- **Multi-Agent Systems** — Autonomous planning, code/browser tool execution, and agent reliability
+- **Inference & Evaluation** — Latency/throughput optimization, automated benchmarks, and regression checks
 
-### 🧰 Tech Stack
+## 02 · Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+| Layer | Technologies |
+| :--- | :--- |
+| **AI & LLM** | ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=38BDF8) ![PyTorch](https://img.shields.io/badge/PyTorch-161B22?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![Transformers](https://img.shields.io/badge/Transformers-161B22?style=flat-square&logo=huggingface&logoColor=FFD21E) |
+| **Backend & Infra** | ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6) ![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688) ![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) |
 
-### 📊 GitHub Stats
+## 03 · Open Source & Projects
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fjrryjq&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fjrryjq&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
+| Project | Focus | Status |
+| :--- | :--- | :--- |
+| [`fjrryjq/fjrryjq`](https://github.com/fjrryjq/fjrryjq) | GitHub profile & custom SVG constellation banner | Active |
+| *Upcoming LLM / Agent Projects* | RAG tooling, agent evaluation & open-source PRs | In Progress |
