@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 162" width="850" height="162" role="img" aria-label="Tech Stack and Terminal Footer">
+  <defs>
+    <linearGradient id="sBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="sBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; fill: #8b949e; letter-spacing: 0.4px; }
+    .pill { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; fill: #e2e8f0; }
+    .cmd { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; fill: #64748b; }
+    .cmd-hi { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; fill: #79c0ff; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+  </style>
+
+  <!-- Incoming Vertical Bus -->
+  <line x1="56" y1="0" x2="56" y2="20" stroke="#38bdf8" stroke-width="1.8" opacity="0.75"/>
+  <line x1="794" y1="0" x2="794" y2="20" stroke="#818cf8" stroke-width="1.4" opacity="0.55"/>
+  <circle r="2.4" fill="#e0f2fe">
+    <animate attributeName="cx" values="56;56" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="0;20" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;1;0" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Card -->
+  <g transform="translate(0, 20)">
+    <rect x="0.75" y="0.75" width="848.5" height="140.5" rx="12" fill="url(#sBg)" stroke="#30363d" stroke-width="1"/>
+    <path d="M 1 13 A 12 12 0 0 1 13 1 L 837 1 A 12 12 0 0 1 849 13 L 849 40 L 1 40 Z" fill="#161b22"/>
+    <line x1="1" y1="40" x2="849" y2="40" stroke="#30363d" stroke-width="1"/>
+    <circle cx="22" cy="20.5" r="4.5" fill="#30363d"/>
+    <circle cx="38" cy="20.5" r="4.5" fill="#30363d"/>
+    <circle cx="54" cy="20.5" r="4.5" fill="#30363d"/>
+    <text x="74" y="24.5" class="hdr">fjrryjq@stack ~ runtime &amp; tooling</text>
+
+    <rect x="28.0" y="58" width="59.2" height="28" rx="6" fill="#11161f" stroke="#21262d" stroke-width="1"/>
+    <circle cx="38.5" cy="72" r="2.6" fill="#38bdf8"/>
+    <text x="46.5" y="76" class="pill">Python</text>
+    <rect x="93.7" y="58" width="65.9" height="28" rx="6" fill="#11161f" stroke="#21262d" stroke-width="1"/>
+    <circle cx="104.2" cy="72" r="2.6" fill="#818cf8"/>
+    <text x="112.2" y="76" class="pill">PyTorch</text>
+    <rect x="166.1" y="58" width="99.4" height="28" rx="6" fill="#11161f" stroke="#21262d" stroke-width="1"/>
+    <circle cx="176.6" cy="72" r="2.6" fill="#38bdf8"/>
+    <text x="184.6" y="76" class="pill">Transformers</text>
+    <rect x="272.0" y="58" width="86.0" height="28" rx="6" fill="#11161f" stroke="#21262d" stroke-width="1"/>
+    <circle cx="282.5" cy="72" r="2.6" fill="#3178c6"/>
+    <text x="290.5" y="76" class="pill">TypeScript</text>
+    <rect x="364.5" y="58" width="50.0" height="28" rx="6" fill="#11161f" stroke="#21262d" stroke-width="1"/>
+    <circle cx="375.0" cy="72" r="2.6" fill="#fbbf24"/>
+    <text x="383.0" y="76" class="pill">Bun</text>
+    <rect x="421.0" y="58" width="50.0" height="28" rx="6" fill="#11161f" stroke="#21262d" stroke-width="1"/>
+    <circle cx="431.5" cy="72" r="2.6" fill="#34d399"/>
+    <text x="439.5" y="76" class="pill">Zod</text>
+    <rect x="477.5" y="58" width="52.5" height="28" rx="6" fill="#11161f" stroke="#21262d" stroke-width="1"/>
+    <circle cx="488.0" cy="72" r="2.6" fill="#60a5fa"/>
+    <text x="496.0" y="76" class="pill">Biome</text>
+    <rect x="536.5" y="58" width="65.9" height="28" rx="6" fill="#11161f" stroke="#21262d" stroke-width="1"/>
+    <circle cx="547.0" cy="72" r="2.6" fill="#34d399"/>
+    <text x="555.0" y="76" class="pill">FastAPI</text>
+    <rect x="608.9" y="58" width="59.2" height="28" rx="6" fill="#11161f" stroke="#21262d" stroke-width="1"/>
+    <circle cx="619.4" cy="72" r="2.6" fill="#38bdf8"/>
+    <text x="627.4" y="76" class="pill">Docker</text>
+    <rect x="674.6" y="58" width="112.8" height="28" rx="6" fill="#11161f" stroke="#21262d" stroke-width="1"/>
+    <circle cx="685.1" cy="72" r="2.6" fill="#a78bfa"/>
+    <text x="693.1" y="76" class="pill">GitHub Actions</text>
+
+    <line x1="28" y1="102" x2="822" y2="102" stroke="#21262d" stroke-width="1"/>
+    <text x="28" y="124" class="cmd-hi">&gt; whoami</text>
+    <text x="104" y="124" class="cmd">turning probabilistic tokens into deterministic systems · @fjrryjq</text>
+    <rect x="572" y="114" width="6.5" height="12" rx="1" fill="#79c0ff" class="cursor"/>
+    <rect x="28" y="138" width="794" height="2" rx="1" fill="url(#sBar)" opacity="0.55"/>
+  </g>
+
+  <!-- Terminating Sockets -->
+  <circle cx="56" cy="20" r="3.5" fill="#0d1117" stroke="#38bdf8" stroke-width="1.5"/>
+  <circle cx="794" cy="20" r="3" fill="#0d1117" stroke="#818cf8" stroke-width="1.3"/>
+</svg>
