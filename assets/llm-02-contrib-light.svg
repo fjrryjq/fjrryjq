@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 242" width="850" height="242" role="img" aria-label="Open Source Contributions — Transformer Layer Flow">
+  <g>
+    <line x1="48" y1="0" x2="48" y2="22" stroke="rgba(9,9,11,0.14)" stroke-width="1"/>
+    <line x1="425" y1="0" x2="425" y2="22" stroke="rgba(9,9,11,0.14)" stroke-width="1.2"/>
+    <line x1="802" y1="0" x2="802" y2="22" stroke="rgba(9,9,11,0.14)" stroke-width="1"/>
+    <circle r="2" fill="#0284c7" opacity="0">
+      <animate attributeName="cx" values="48;48" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;22" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2.2" fill="#0f766e" opacity="0">
+      <animate attributeName="cx" values="425;425" dur="3s" begin="0.6s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;22" dur="3s" begin="0.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0" dur="3s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2" fill="#0284c7" opacity="0">
+      <animate attributeName="cx" values="802;802" dur="4s" begin="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;22" dur="4s" begin="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0" dur="4s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="48" cy="22" r="2.6" fill="none" stroke="#0284c7" stroke-width="1" opacity="0.65"/>
+    <circle cx="425" cy="22" r="3" fill="none" stroke="#0f766e" stroke-width="1.1" opacity="0.75"/>
+    <circle cx="802" cy="22" r="2.6" fill="none" stroke="#0284c7" stroke-width="1" opacity="0.65"/>
+  </g>
+  <g transform="translate(0, 22)">
+    <rect x="0.5" y="0.5" width="849" height="197" rx="14" fill="rgba(9,9,11,0.022)" stroke="rgba(9,9,11,0.14)" stroke-width="1"/>
+    <line x1="0.5" y1="38" x2="849.5" y2="38" stroke="rgba(9,9,11,0.07)" stroke-width="1"/>
+    <text x="28" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10.5" fill="#71717a" letter-spacing="1.6">02 · TRANSFORMER LAYERS · OPEN SOURCE</text>
+    <text x="822" y="23" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10" fill="#71717a" letter-spacing="1.2">3 REPOS</text>
+
+    <!-- Residual stream across layers -->
+    <line x1="48" y1="38" x2="48" y2="54" stroke="rgba(9,9,11,0.14)" stroke-width="1"/>
+    <line x1="425" y1="38" x2="425" y2="68" stroke="rgba(9,9,11,0.14)" stroke-width="1"/>
+    <line x1="802" y1="38" x2="802" y2="54" stroke="rgba(9,9,11,0.14)" stroke-width="1"/>
+    <line x1="48" y1="54" x2="802" y2="54" stroke="rgba(9,9,11,0.07)" stroke-width="1"/>
+    <line x1="163" y1="54" x2="163" y2="68" stroke="rgba(9,9,11,0.14)" stroke-width="1"/>
+    <line x1="687" y1="54" x2="687" y2="68" stroke="rgba(9,9,11,0.14)" stroke-width="1"/>
+    <circle r="2.2" fill="#0284c7" opacity="0.8">
+      <animate attributeName="cx" values="48;802;48" dur="8.4s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="54;54;54" dur="8.4s" repeatCount="indefinite"/>
+    </circle>
+    <g transform="translate(36, 68)">
+      <rect x="0" y="0" width="254" height="92" rx="10" fill="rgba(9,9,11,0.038)" stroke="rgba(9,9,11,0.14)" stroke-width="1"/>
+      <text x="18" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="9.5" fill="#71717a" letter-spacing="1.4">LAYER 01</text>
+      <circle cx="236" cy="18" r="2.6" fill="#0284c7">
+        <animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.4s" begin="0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="18" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="11.5" fill="#52525b">coleam00 /</text>
+      <text x="18" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="19" font-weight="700" fill="#09090b">Archon</text>
+      <line x1="18" y1="79" x2="236" y2="79" stroke="rgba(9,9,11,0.07)" stroke-width="1"/>
+      <rect x="18" y="78" width="44" height="2" rx="1" fill="#0284c7" opacity="0.65">
+        <animate attributeName="x" values="18;192;18" dur="6.5s" begin="0s" repeatCount="indefinite"/>
+      </rect>
+      <text x="18" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10.5" fill="#71717a">TypeScript</text>
+      <text x="236" y="108" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10.5" fill="#52525b">24.2k ★</text>
+    </g>
+    <g transform="translate(298, 68)">
+      <rect x="0" y="0" width="254" height="92" rx="10" fill="rgba(9,9,11,0.038)" stroke="rgba(9,9,11,0.14)" stroke-width="1"/>
+      <text x="18" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="9.5" fill="#71717a" letter-spacing="1.4">LAYER 02</text>
+      <circle cx="236" cy="18" r="2.6" fill="#0f766e">
+        <animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.4s" begin="1.1s" repeatCount="indefinite"/>
+      </circle>
+      <text x="18" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="11.5" fill="#52525b">open-kitty /</text>
+      <text x="18" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="19" font-weight="700" fill="#09090b">spec-kitty</text>
+      <line x1="18" y1="79" x2="236" y2="79" stroke="rgba(9,9,11,0.07)" stroke-width="1"/>
+      <rect x="18" y="78" width="44" height="2" rx="1" fill="#0f766e" opacity="0.65">
+        <animate attributeName="x" values="18;192;18" dur="6.5s" begin="1.1s" repeatCount="indefinite"/>
+      </rect>
+      <text x="18" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10.5" fill="#71717a">Python</text>
+      <text x="236" y="108" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10.5" fill="#52525b">1.8k ★</text>
+    </g>
+    <g transform="translate(560, 68)">
+      <rect x="0" y="0" width="254" height="92" rx="10" fill="rgba(9,9,11,0.038)" stroke="rgba(9,9,11,0.14)" stroke-width="1"/>
+      <text x="18" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="9.5" fill="#71717a" letter-spacing="1.4">LAYER 03</text>
+      <circle cx="236" cy="18" r="2.6" fill="#0284c7">
+        <animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.4s" begin="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="18" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="11.5" fill="#52525b">rtk-ai /</text>
+      <text x="18" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="19" font-weight="700" fill="#09090b">rtk</text>
+      <line x1="18" y1="79" x2="236" y2="79" stroke="rgba(9,9,11,0.07)" stroke-width="1"/>
+      <rect x="18" y="78" width="44" height="2" rx="1" fill="#0284c7" opacity="0.65">
+        <animate attributeName="x" values="18;192;18" dur="6.5s" begin="2.2s" repeatCount="indefinite"/>
+      </rect>
+      <text x="18" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10.5" fill="#71717a">Rust</text>
+      <text x="236" y="108" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10.5" fill="#52525b">91.0k ★</text>
+    </g>
+  </g>
+  <g>
+    <line x1="48" y1="220" x2="48" y2="242" stroke="rgba(9,9,11,0.14)" stroke-width="1"/>
+    <line x1="425" y1="220" x2="425" y2="242" stroke="rgba(9,9,11,0.14)" stroke-width="1.2"/>
+    <line x1="802" y1="220" x2="802" y2="242" stroke="rgba(9,9,11,0.14)" stroke-width="1"/>
+    <circle r="2" fill="#0284c7" opacity="0">
+      <animate attributeName="cx" values="48;48" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="220;242" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2.2" fill="#0f766e" opacity="0">
+      <animate attributeName="cx" values="425;425" dur="3s" begin="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="220;242" dur="3s" begin="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0" dur="3s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2" fill="#0284c7" opacity="0">
+      <animate attributeName="cx" values="802;802" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="220;242" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="48" cy="220" r="2.6" fill="none" stroke="#0284c7" stroke-width="1" opacity="0.65"/>
+    <circle cx="425" cy="220" r="3" fill="none" stroke="#0f766e" stroke-width="1.1" opacity="0.75"/>
+    <circle cx="802" cy="220" r="2.6" fill="none" stroke="#0284c7" stroke-width="1" opacity="0.65"/>
+  </g>
+</svg>
