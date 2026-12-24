@@ -1,169 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 420" width="850" height="420" role="img" aria-label="@fjrryjq — Cyber Orbital HUD">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 360" width="850" height="360" role="img" aria-label="@fjrryjq">
   <defs>
-    <linearGradient id="voidBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#04060c"/>
-      <stop offset="48%" stop-color="#070b15"/>
-      <stop offset="100%" stop-color="#090d1b"/>
-    </linearGradient>
-    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="50%" stop-color="#a855f7"/>
-      <stop offset="100%" stop-color="#34d399"/>
-    </linearGradient>
-    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#67e8f9"/>
-      <stop offset="48%" stop-color="#f0f6fc"/>
-      <stop offset="100%" stop-color="#c084fc"/>
-    </linearGradient>
-    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="sweeper" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#e0f2fe" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="hudCyan" cx="76%" cy="44%" r="48%">
-      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.20"/>
-      <stop offset="55%" stop-color="#0e7490" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#04060c" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="hudViolet" cx="22%" cy="62%" r="48%">
-      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.18"/>
-      <stop offset="55%" stop-color="#4c1d95" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#04060c" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="hexGrid" width="28" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 7 0 L 21 0 L 28 12 L 21 24 L 7 24 L 0 12 Z" fill="none" stroke="#1e293b" stroke-width="0.6" opacity="0.45"/>
+    <pattern id="microDot" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.6" fill="#27272a" opacity="0.55"/>
     </pattern>
-    <filter id="glowSm" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="2.4" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="glowMd" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="4.5" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <clipPath id="panelClip">
-      <polygon points="18,1 832,1 849,18 849,382 832,399 18,399 1,382 1,18"/>
-    </clipPath>
   </defs>
-  <style>
-    .handle { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace; font-size: 56px; font-weight: 800; letter-spacing: -1px; fill: url(#heroGrad); }
-    .sub { font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 16px; fill: #94a3b8; letter-spacing: 0.8px; }
-    .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace; font-size: 11px; fill: #67e8f9; letter-spacing: 2.2px; }
-    .coord { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace; font-size: 10px; fill: #475569; letter-spacing: 1.6px; }
-  </style>
   <g transform="translate(0, 0)">
-    <polygon points="18,1 832,1 849,18 849,382 832,399 18,399 1,382 1,18" fill="url(#voidBg)" stroke="#1e293b" stroke-width="1.2"/>
-    <g clip-path="url(#panelClip)">
-      <rect x="0" y="0" width="850" height="400" fill="url(#hexGrid)" opacity="0.6"/>
-      <rect x="0" y="0" width="850" height="400" fill="url(#hudCyan)"/>
-      <rect x="0" y="0" width="850" height="400" fill="url(#hudViolet)"/>
-      <!-- Animated subtle CRT scan beam -->
-      <rect x="0" y="-24" width="850" height="24" fill="url(#scanBeam)">
-        <animate attributeName="y" values="-24;400" dur="7.5s" repeatCount="indefinite"/>
-      </rect>
-      <!-- Header strip -->
-      <rect x="0" y="0" width="850" height="36" fill="#0b1120" fill-opacity="0.88"/>
-      <line x1="0" y1="36" x2="850" y2="36" stroke="url(#neonLine)" stroke-width="1" opacity="0.45"/>
-    </g>
-    <!-- Chamfered corner brackets -->
-    <path d="M 1 28 L 1 18 L 18 1 L 34 1" fill="none" stroke="#22d3ee" stroke-width="2" filter="url(#glowSm)"/>
-    <path d="M 816 1 L 832 1 L 849 18 L 849 28" fill="none" stroke="#a855f7" stroke-width="2" filter="url(#glowSm)"/>
-    <path d="M 1 372 L 1 382 L 18 399 L 34 399" fill="none" stroke="#34d399" stroke-width="1.8" opacity="0.85"/>
-    <path d="M 816 399 L 832 399 L 849 382 L 849 372" fill="none" stroke="#22d3ee" stroke-width="1.8" opacity="0.85"/>
-    <!-- Status LEDs & Title -->
-    <circle cx="28" cy="18" r="3" fill="#22d3ee" filter="url(#glowSm)"/>
-    <circle cx="40" cy="18" r="3" fill="#a855f7" opacity="0.85"/>
-    <circle cx="52" cy="18" r="3" fill="#34d399" opacity="0.85"/>
-    <text x="68" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="11.5" fill="#cbd5e1" letter-spacing="1.2">HUD://FJRRYJQ.CORE</text>
-    <circle cx="670" cy="18" r="3" fill="#34d399" filter="url(#glowSm)">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite"/>
+    <rect x="0.5" y="0.5" width="849" height="339" rx="10" fill="#09090b" stroke="#232329" stroke-width="1"/>
+    <line x1="1" y1="36" x2="849" y2="36" stroke="#18181b" stroke-width="1"/>
+    <text x="28" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10.5" fill="#52525b" letter-spacing="1.2">01</text>
+    <text x="58" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="11" fill="#a1a1aa" letter-spacing="0.6">PROFILE</text>
+    <circle cx="716" cy="18" r="2.2" fill="#2dd4bf" opacity="0.65">
+      <animate attributeName="opacity" values="0.25;0.75;0.25" dur="3.6s" repeatCount="indefinite"/>
     </circle>
-    <text x="680" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10.5" fill="#34d399" letter-spacing="1.2">ONLINE · SYS 01</text>
-    <!-- Sweeping perspective grid -->
-    <g stroke="#22d3ee" stroke-width="0.6" opacity="0.16">
-      <line x1="0" y1="305" x2="850" y2="305"/>
-      <line x1="0" y1="335" x2="850" y2="335"/>
-      <line x1="0" y1="368" x2="850" y2="368"/>
-      <line x1="620" y1="220" x2="60" y2="399"/>
-      <line x1="620" y1="220" x2="260" y2="399"/>
-      <line x1="620" y1="220" x2="450" y2="399"/>
-      <line x1="620" y1="220" x2="620" y2="399"/>
-      <line x1="620" y1="220" x2="795" y2="399"/>
-    </g>
+    <text x="726" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10" fill="#52525b" letter-spacing="1">ACTIVE</text>
+    <rect x="1" y="37" width="848" height="302" rx="9" fill="url(#microDot)"/>
 
-    <!-- Orbital Reactor Core -->
-    <g transform="translate(632, 204)">
-      <circle r="138" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 10"/>
+    <!-- Subtle concentric precision rings (right) -->
+    <g transform="translate(648, 186)">
+      <circle r="112" fill="none" stroke="#18181b" stroke-width="1"/>
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
-        <circle r="126" fill="none" stroke="#22d3ee" stroke-width="1.4" stroke-dasharray="44 26 8 26" opacity="0.72" filter="url(#glowSm)"/>
-        <circle cx="126" cy="0" r="4" fill="#67e8f9" filter="url(#glowMd)"/>
-        <circle cx="-126" cy="0" r="3" fill="#a855f7" filter="url(#glowSm)"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="64s" repeatCount="indefinite"/>
+        <circle r="92" fill="none" stroke="#232329" stroke-width="1" stroke-dasharray="14 10"/>
+        <circle cx="92" cy="0" r="2.2" fill="#2dd4bf" opacity="0.6"/>
       </g>
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/>
-        <circle r="92" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-dasharray="28 18" opacity="0.75"/>
-        <circle cx="0" cy="-92" r="3.6" fill="#e9d5ff" filter="url(#glowSm)"/>
-        <circle cx="0" cy="92" r="3" fill="#34d399" filter="url(#glowSm)"/>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="44s" repeatCount="indefinite"/>
+        <circle r="64" fill="none" stroke="#232329" stroke-width="0.9" stroke-dasharray="4 8"/>
+        <circle cx="0" cy="-64" r="1.8" fill="#a1a1aa" opacity="0.65"/>
       </g>
-      <ellipse rx="164" ry="48" transform="rotate(-18)" fill="none" stroke="#22d3ee" stroke-width="1" opacity="0.35"/>
-      <ellipse rx="146" ry="40" transform="rotate(24)" fill="none" stroke="#a855f7" stroke-width="1" opacity="0.32"/>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
-        <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="#071020" fill-opacity="0.7" stroke="#34d399" stroke-width="1.3" opacity="0.82"/>
-      </g>
-      <circle r="22" fill="#04060c" stroke="#22d3ee" stroke-width="1.8" filter="url(#glowSm)"/>
-      <circle r="8" fill="#67e8f9" filter="url(#glowMd)">
-        <animate attributeName="r" values="6;10;6" dur="2.6s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.7;1;0.7" dur="2.6s" repeatCount="indefinite"/>
+      <circle r="32" fill="none" stroke="#18181b" stroke-width="1"/>
+      <line x1="-118" y1="0" x2="118" y2="0" stroke="#18181b" stroke-width="0.8"/>
+      <line x1="0" y1="-118" x2="0" y2="118" stroke="#18181b" stroke-width="0.8"/>
+      <circle r="3" fill="#2dd4bf" opacity="0.72">
+        <animate attributeName="opacity" values="0.35;0.85;0.35" dur="4s" repeatCount="indefinite"/>
       </circle>
     </g>
 
-    <!-- Energy conduits fanning down to bottom bus ports -->
-    <g fill="none" opacity="0.65">
-      <path d="M 110 280 C 110 345, 48 335, 48 399" stroke="#22d3ee" stroke-width="1.5"/>
-      <path d="M 425 320 L 425 399" stroke="#a855f7" stroke-width="1.8"/>
-      <path d="M 632 296 C 632 350, 802 335, 802 399" stroke="#34d399" stroke-width="1.5"/>
+    <!-- Quiet left typography block -->
+    <g transform="translate(56, 0)">
+      <rect x="0" y="114" width="28" height="2" rx="1" fill="#2dd4bf" opacity="0.75"/>
+      <text x="0" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="48" font-weight="600" letter-spacing="-1" fill="#e4e4e7">@fjrryjq</text>
+      <text x="2" y="206" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#a1a1aa" letter-spacing="0.2">Large Language Models · Inference · Agents</text>
+      <text x="2" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10.5" fill="#52525b" letter-spacing="1.6">SYSTEMS · EVALUATION · TOOL USE</text>
     </g>
 
-    <!-- Left Hero Title + sweeping highlight -->
-    <g transform="translate(56, 0)">
-      <rect x="0" y="114" width="66" height="3.5" rx="1.75" fill="url(#neonLine)" filter="url(#glowSm)"/>
-      <text x="0" y="182" class="handle" filter="url(#glowSm)">@fjrryjq</text>
-      <rect x="-40" y="128" width="90" height="72" fill="url(#sweeper)" opacity="0.55">
-        <animate attributeName="x" values="-90;420;-90" dur="5.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="2" y="218" class="sub">Large Language Models · Inference · Agents</text>
-      <text x="2" y="252" class="tag">SYSTEMS // EVALUATION // TOOL USE</text>
-      <text x="2" y="376" class="coord">NODE: 0x01 · GRID: 850×420 · LINK: 3-BUS</text>
-    </g>
+    <!-- Quiet vertical exit traces to bottom sockets -->
+    <line x1="48" y1="304" x2="48" y2="340" stroke="#18181b" stroke-width="1"/>
+    <line x1="425" y1="304" x2="425" y2="340" stroke="#18181b" stroke-width="1"/>
+    <line x1="802" y1="304" x2="802" y2="340" stroke="#18181b" stroke-width="1"/>
+    <text x="28" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="9.5" fill="#3f3f46" letter-spacing="1.2">850×360</text>
+    <text x="760" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="9.5" fill="#3f3f46" letter-spacing="1.2">3-BUS</text>
   </g>
   <g>
-    <line x1="48" y1="400" x2="48" y2="420" stroke="#22d3ee" stroke-width="2" opacity="0.65"/>
-    <line x1="425" y1="400" x2="425" y2="420" stroke="#a855f7" stroke-width="2.4" opacity="0.78"/>
-    <line x1="802" y1="400" x2="802" y2="420" stroke="#34d399" stroke-width="2" opacity="0.65"/>
-    <circle r="2.6" fill="#a5f3fc" filter="url(#glowSm)">
-      <animate attributeName="cx" values="48;48" dur="1.7s" begin="0.8s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="400;420" dur="1.7s" begin="0.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0.95" dur="1.7s" begin="0.8s" repeatCount="indefinite"/>
+    <line x1="48" y1="340" x2="48" y2="360" stroke="#232329" stroke-width="1"/>
+    <line x1="425" y1="340" x2="425" y2="360" stroke="#232329" stroke-width="1"/>
+    <line x1="802" y1="340" x2="802" y2="360" stroke="#232329" stroke-width="1"/>
+    <circle r="1.8" fill="#2dd4bf">
+      <animate attributeName="cx" values="48;48" dur="3.4s" begin="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="340;360" dur="3.4s" begin="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.55;0" dur="3.4s" begin="1.6s" repeatCount="indefinite"/>
     </circle>
-    <circle r="3" fill="#e9d5ff" filter="url(#glowSm)">
-      <animate attributeName="cx" values="425;425" dur="1.3s" begin="0.1s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="400;420" dur="1.3s" begin="0.1s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1" dur="1.3s" begin="0.1s" repeatCount="indefinite"/>
+    <circle r="2" fill="#2dd4bf">
+      <animate attributeName="cx" values="425;425" dur="2.8s" begin="0.3s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="340;360" dur="2.8s" begin="0.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.7;0" dur="2.8s" begin="0.3s" repeatCount="indefinite"/>
     </circle>
-    <circle r="2.6" fill="#a7f3d0" filter="url(#glowSm)">
-      <animate attributeName="cx" values="802;802" dur="2.1s" begin="0.4s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="400;420" dur="2.1s" begin="0.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0.9" dur="2.1s" begin="0.4s" repeatCount="indefinite"/>
+    <circle r="1.8" fill="#2dd4bf">
+      <animate attributeName="cx" values="802;802" dur="3.8s" begin="0.9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="340;360" dur="3.8s" begin="0.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.5;0" dur="3.8s" begin="0.9s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="48" cy="400" r="4" fill="#050811" stroke="#22d3ee" stroke-width="1.6"/>
-    <circle cx="425" cy="400" r="4.8" fill="#050811" stroke="#a855f7" stroke-width="1.8"/>
-    <circle cx="802" cy="400" r="4" fill="#050811" stroke="#34d399" stroke-width="1.6"/>
+    <circle cx="48" cy="340" r="2.5" fill="#09090b" stroke="#52525b" stroke-width="1"/>
+    <circle cx="425" cy="340" r="2.8" fill="#09090b" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="802" cy="340" r="2.5" fill="#09090b" stroke="#52525b" stroke-width="1"/>
   </g>
 </svg>
